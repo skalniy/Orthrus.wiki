@@ -1,4 +1,3 @@
-# API
 ## class *RouterController*
 | Types |  |
 | --- | --- |
